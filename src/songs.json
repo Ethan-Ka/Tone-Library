@@ -1,0 +1,28 @@
+{
+  "songs": [
+    {
+      "title": "Be Quiet and Drive (Far Away)",
+      "artist": "Deftones",
+      "chain": [
+        { "name": "Wah", "on": false, "knobs": {} },
+        { "name": "Compressor", "on": false, "knobs": {} },
+        { "name": "DS-1", "on": true, "knobs": { "Tone": 11, "Level": 2, "Dist": 1 } },
+        { "name": "Flamma", "on": true, "mode": "Chorus", "knobs": { "Ctrl": 3, "Speed": 11, "Depth": 12 } },
+        { "name": "Levitate", "on": false, "knobs": {} },
+        { "name": "Amp", "on": true, "mode": "Clean", "knobs": {} }
+      ]
+    }, 
+    {
+      "title": "A Song for the Dead",
+      "artist": "Queens of the Stone Age",
+      "chain": [
+        { "name": "Wah", "on": false, "knobs": {} },
+        { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 11 } },
+        { "name": "DS-1", "on": true, "knobs": { "Tone": 1, "Dist": 9 } },
+        { "name": "Flamma", "on": false, "knobs": {} },
+        { "name": "Levitate", "on": false, "knobs": {} },
+        { "name": "Amp", "on": true, "mode": "Clean", "knobs": { "Treble": 12, "Middle": 5, "Bass": 7 } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+body {
+  margin: 8px;
+}
+
+body {
+  display: flex;
+  gap: 2em;
+}
+
+nav {
+  width: 12em;
+}
+
+#song-list {
+  list-style: none;
+}
+
+#song-list a.selected {
+  font-weight: bold;
+  color: black;
+}
+
+#chain {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.device {
+  border: 1px solid black;
+  padding: 8px;
+}
+
+.device h2 {
+  font-size: 1em;
+  margin: 0;
+}
+
+.off {
+  color: gray;
+}
+
+.knobs {
+  display: flex;
+  gap: 1em;
+}
+
+.knob {
+  margin: 0;
+  text-align: center;
+}
+
+.knob circle {
+  fill: none;
+  stroke: currentColor;
+}
+
+.knob line {
+  stroke: currentColor;
+  stroke-width: 2;
+}
