@@ -1,5 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
 body {
   margin: 8px;
+  font-family: "Roboto", sans-serif;
 }
 
 body {
@@ -27,18 +30,21 @@ nav {
   flex-wrap: wrap;
 }
 
-.device {
+.pedal {
+  text-align: center;
   border: 1px solid black;
   padding: 8px;
 }
 
-.device h2 {
-  font-size: 1em;
+.pedal h2 {
+  text-align: center;
+  font-size: 1.25em;
   margin: 0;
 }
 
 .off {
   color: gray;
+  min-width: 8.8em;
 }
 
 .knobs {

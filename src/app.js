@@ -16,6 +16,12 @@
       ]
     }, 
 
+
+    OTHER AI NOTES:
+
+    I had a basic outline of functions given to me by AI for a starting point of the structure of this file. This is why there is the obvious AI tell of listing before functions 2 and 3.
+    I had to do the implementation myself :)
+
     --- AI GENERATED CHEAT SHEET --
 Purpose: the JavaScript concepts you need to build app.js:
 load songs.json, list the songs, and show one song's pedal chain.
@@ -124,6 +130,8 @@ DEBUGGING HABITS
     Elements = what did my JS actually build?
   - "Cannot read properties of undefined" = something to the LEFT
     of the dot is undefined. Find out why.
+
+
     */
 
 
@@ -134,6 +142,10 @@ let title = document.getElementById("song-title");
 let artist = document.getElementById("song-artist");
 let chain = document.getElementById("chain");
 
+
+// the do everything function
+// load json data and build the song list (by calling the showSong function) 
+// add click listeners to each song for switching songs
 
 async function start() {
   let data;
@@ -163,6 +175,8 @@ async function start() {
 
 // 2. Show one song
 
+// add the song's title and artist (from songs.json) to the list element using very cool for each's 
+
 function showSong(song, link) {
   title.textContent = song.title;
   artist.textContent = song.artist;
@@ -180,18 +194,24 @@ function showSong(song, link) {
 
 // 3. Make one pedal box
 
+// add a DIV with the pedal name, state, etc etc from songs.json
+// draw the knobs with the makeKnob function below
+// SVGs and stuff
+
+
 function makePedal(pedal) {
   let box = document.createElement("li");
-  box.classList.add("device");
+  box.classList.add("pedal");
 
   if (!(pedal.on)) {
     box.classList.add("off");
   }
-
+  // pedal name
   let heading = document.createElement("h2");
   heading.textContent = pedal.name;
   box.append(heading);
 
+  // pedal on / off
   let state = document.createElement("p");
   state.className = "state";
   if (pedal.on) {
@@ -201,16 +221,17 @@ function makePedal(pedal) {
   }
   box.append(state);
 
+  // if there is a pedal mode, add the field for it
   if (pedal.mode) {
-    let mode = document.createElement("p");
-    mode.className = "mode";
-    mode.textContent = pedal.mode;
-    box.append(mode);
+    state.className = "mode";
+    state.textContent = state.textContent + " | " + pedal.mode;
   }
 
+  // create a row for the knobs
   let row = document.createElement("div");
   row.className = "knobs";
   for (let [label, number] of Object.entries(pedal.knobs)) {
+    // draw knobs for each knob in the json
     row.append(makeKnob(label, number));
   }
   box.append(row);
@@ -226,7 +247,7 @@ function makeKnob(label, number) {
   figure.innerHTML =
     '<svg width="48" height="48">' +
       '<circle cx="24" cy="24" r="20" />' +
-      '<line x1="24" y1="24" x2="24" y2="6" transform="rotate(' + number * 30 + ' 24 24)" />' +
+      '<line x1="24" y1="24" x2="24" y2="6" transform="rotate(' + number * 30 + ' 24 24)" />' + // multiply the knob number by 30 to get degress because clock turning goes from 0- 12 and 12 * 30 is 360 YAY
     '</svg>' +
     '<figcaption>' + label + ' ' + number + '</figcaption>';
 
