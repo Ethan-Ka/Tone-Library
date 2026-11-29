@@ -141,7 +141,7 @@ let list = document.getElementById("song-list");
 let title = document.getElementById("song-title");
 let artist = document.getElementById("song-artist");
 let chain = document.getElementById("chain");
-
+let divisions = document.getElementById("divisions");
 
 // the do everything function
 // load json data and build the song list (by calling the showSong function) 
@@ -180,16 +180,51 @@ async function start() {
 function showSong(song, link) {
   title.textContent = song.title;
   artist.textContent = song.artist;
+  markSelected(list.querySelectorAll("a"), link);
 
-  for (let a of list.querySelectorAll("a")) {
-    a.classList.remove("selected");
+  divisions.innerHTML = "";
+
+  if (song.chain) {
+    showChain(song.chain);
+
+  } 
+  // checks if divisions exists and has content
+  else if (song.divisions && Object.keys(song.divisions).length > 0) {
+    for (let name of Object.keys(song.divisions)) {
+      // the button is declared to let so that we can access the button in the click handler
+      let button = document.createElement("button"); // button with javascript handler so we don't have to go through a links
+      button.textContent = name;
+      button.addEventListener("click", (e) => {
+        markSelected(divisions.querySelectorAll("button"), button);
+        showChain(song.divisions[name]);
+      });
+      divisions.appendChild(button);
+    }
+    divisions.querySelector("button").click(); // automatically click the first button to show the first division
+  } else {
+    chain.innerHTML = "";
+    let item = document.createElement("li");
+    item.textContent = "No settings saved for this song.";
+    chain.append(item);
   }
-  link.classList.add("selected");
 
+}
+
+function showChain(pedals) {
   chain.innerHTML = "";
-  for (let pedal of song.chain) {
+  for (let pedal of pedals) {
     chain.append(makePedal(pedal));
   }
+}
+
+
+
+
+function markSelected(group, active) {
+  for (let el of group) {
+    el.classList.remove("selected");
+  }
+  active.classList.add("selected");
 }
 
 // 3. Make one pedal box
