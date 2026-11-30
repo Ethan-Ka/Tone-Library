@@ -63,4 +63,4 @@ JSONLint
 
 ## Demo
 
-[Video walkthrough](VIDEO_LINK_HERE)
+[Video walkthrough](https://youtu.be/fIus_29mASw)
