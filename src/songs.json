@@ -4,12 +4,23 @@
       "title": "Be Quiet and Drive (Far Away)",
       "artist": "Deftones",
       "divisions": {
-        "Main": [
+        "Verse": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 7, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": false, "knobs": {} },
           { "name": "DS-1", "on": true, "knobs": { "Tone": 11, "Level": 2, "Dist": 1 } },
           { "name": "Big Muff", "on": false, "knobs": {} },
           { "name": "Flamma", "on": true, "mode": "Chorus", "knobs": { "Ctrl": 3, "Speed": 11, "Depth": 12 } },
+          { "name": "Levitate", "on": false, "knobs": {} },
+          { "name": "Amp", "on": true, "mode": "Clean", "knobs": {} }
+        ],
+        "Chorus": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 10, "Tone": 10 } },
+          { "name": "Wah", "on": false, "knobs": {} },
+          { "name": "Compressor", "on": false, "knobs": {} },
+          { "name": "DS-1", "on": true, "knobs": { "Tone": 11, "Level": 1, "Dist": 3 } },
+          { "name": "Big Muff", "on": false, "knobs": {} },
+          { "name": "Flamma", "on": true, "mode": "Chorus", "knobs": { "Ctrl": 3, "Speed": 11, "Depth": 10 } },
           { "name": "Levitate", "on": false, "knobs": {} },
           { "name": "Amp", "on": true, "mode": "Clean", "knobs": {} }
         ]
@@ -19,11 +30,22 @@
       "title": "A Song for the Dead",
       "artist": "Queens of the Stone Age",
       "divisions": {
-        "Main": [
+        "Riff": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 10, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 11 } },
           { "name": "DS-1", "on": true, "knobs": { "Tone": 1, "Dist": 9 } },
           { "name": "Big Muff", "on": true, "mode": "Tone: Off | Wicker: On", "knobs": { "Volume": 12, "Tone": 1, "Sustain": 12 } },
+          { "name": "Flamma", "on": false, "knobs": {} },
+          { "name": "Levitate", "on": false, "knobs": {} },
+          { "name": "Amp", "on": true, "mode": "Clean", "knobs": { "Treble": 12, "Middle": 5, "Bass": 7 } }
+        ],
+        "Verse": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 8, "Tone": 10 } },
+          { "name": "Wah", "on": false, "knobs": {} },
+          { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 11 } },
+          { "name": "DS-1", "on": false, "knobs": {} },
+          { "name": "Big Muff", "on": true, "mode": "Tone: Off | Wicker: On", "knobs": { "Volume": 12, "Tone": 1, "Sustain": 10 } },
           { "name": "Flamma", "on": false, "knobs": {} },
           { "name": "Levitate", "on": false, "knobs": {} },
           { "name": "Amp", "on": true, "mode": "Clean", "knobs": { "Treble": 12, "Middle": 5, "Bass": 7 } }
@@ -34,11 +56,22 @@
       "title": "Dogs",
       "artist": "Pink Floyd",
       "divisions": {
-        "Main": [
+        "Verse": [
+          { "name": "Guitar", "on": true, "pickup": "Rhythm", "knobs": { "Volume": 8, "Tone": 8 } },
+          { "name": "Wah", "on": false, "knobs": {} },
+          { "name": "Compressor", "on": true, "knobs": { "Sustain": 11, "Attack": 12, "Level": 11 } },
+          { "name": "DS-1", "on": false, "knobs": {} },
+          { "name": "Big Muff", "on": false, "knobs": {} },
+          { "name": "Flamma", "on": false, "knobs": {} },
+          { "name": "Levitate", "on": true, "mode": "Reverb", "knobs": { "Reverb": 9, "Decay": 10 } },
+          { "name": "Amp", "on": true, "mode": "Clean", "knobs": {} }
+        ],
+        "Solo": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 10, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": true, "knobs": { "Sustain": 11, "Attack": 12, "Level": 11 } },
           { "name": "DS-1", "on": true, "knobs": { "Dist": 2, "Tone": 1, "Level": 12 } },
-          { "name": "Big Muff", "on": true, "knobs": { "Volume": 1, "Tone": 11, "Sustain": 11 } },
+          { "name": "Big Muff", "on": false, "knobs": { } },
           { "name": "Flamma", "on": false, "knobs": {} },
           { "name": "Levitate", "on": true, "mode": "Reverb", "knobs": { "Reverb": 9, "Decay": 10 } },
           { "name": "Amp", "on": true, "knobs": {} }
@@ -49,10 +82,21 @@
       "title": "Feet Don't Fail Me",
       "artist": "Queens of the Stone Age",
       "divisions": {
-        "Main": [
+        "Intro": [
+          { "name": "Guitar", "on": true, "pickup": "Rhythm", "knobs": { "Volume": 7, "Tone": 8 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 9 } },
-          { "name": "DS-1", "on": true, "knobs": { "Tone": 12, "Level": 10, "Dist": 9 } },
+          { "name": "DS-1", "on": false, "knobs": {} },
+          { "name": "Big Muff", "on": false, "knobs": {} },
+          { "name": "Flamma", "on": false, "knobs": {} },
+          { "name": "Levitate", "on": true, "mode": "Reverb", "knobs": { "Reverb": 11, "Decay": 1 } },
+          { "name": "Amp", "on": true, "mode": "Clean", "knobs": {} }
+        ],
+        "Riff": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 10, "Tone": 10 } },
+          { "name": "Wah", "on": false, "knobs": {} },
+          { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 9 } },
+          { "name": "DS-1", "on": false, "knobs": {} },
           { "name": "Big Muff", "on": true, "mode": "Tone: On | Wicker: On", "knobs": { "Volume": 10, "Tone": 12, "Sustain": 10 } },
           { "name": "Flamma", "on": false, "knobs": {} },
           { "name": "Levitate", "on": false, "knobs": {} },
@@ -64,12 +108,23 @@
       "title": "Go With the Flow",
       "artist": "Queens of the Stone Age",
       "divisions": {
-        "Main": [
+        "Verse": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 8, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 11 } },
           { "name": "DS-1", "on": false, "knobs": {} },
           { "name": "Big Muff", "on": true, "mode": "Tone: Off | Wicker: On", "knobs": { "Volume": 9, "Tone": 1, "Sustain": 8 } },
           { "name": "Flamma", "on": true, "mode": "Chorus", "knobs": { "Ctrl": 1, "Speed": 7, "Depth": 7 } },
+          { "name": "Levitate", "on": false, "knobs": {} },
+          { "name": "Amp", "on": true, "mode": "Clean", "knobs": { "Treble": 2, "Middle": 1, "Bass": 11 } }
+        ],
+        "Chorus": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 10, "Tone": 10 } },
+          { "name": "Wah", "on": false, "knobs": {} },
+          { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 11 } },
+          { "name": "DS-1", "on": false, "knobs": {} },
+          { "name": "Big Muff", "on": true, "mode": "Tone: Off | Wicker: On", "knobs": { "Volume": 10, "Tone": 1, "Sustain": 10 } },
+          { "name": "Flamma", "on": true, "mode": "Chorus", "knobs": { "Ctrl": 1, "Speed": 7, "Depth": 9 } },
           { "name": "Levitate", "on": false, "knobs": {} },
           { "name": "Amp", "on": true, "mode": "Clean", "knobs": { "Treble": 2, "Middle": 1, "Bass": 11 } }
         ]
@@ -79,11 +134,22 @@
       "title": "Regular John",
       "artist": "Queens of the Stone Age",
       "divisions": {
-        "Main": [
+        "Verse": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 8, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": false, "knobs": {} },
           { "name": "DS-1", "on": false, "knobs": {} },
           { "name": "Big Muff", "on": true, "mode": "Tone: Off | Wicker: On", "knobs": { "Volume": 10.5, "Tone": 1, "Sustain": 9 } },
+          { "name": "Flamma", "on": false, "knobs": {} },
+          { "name": "Levitate", "on": false, "knobs": {} },
+          { "name": "Amp", "on": true, "knobs": {} }
+        ],
+        "Chorus": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 10, "Tone": 10 } },
+          { "name": "Wah", "on": false, "knobs": {} },
+          { "name": "Compressor", "on": false, "knobs": {} },
+          { "name": "DS-1", "on": false, "knobs": {} },
+          { "name": "Big Muff", "on": true, "mode": "Tone: Off | Wicker: On", "knobs": { "Volume": 11, "Tone": 1, "Sustain": 10 } },
           { "name": "Flamma", "on": false, "knobs": {} },
           { "name": "Levitate", "on": false, "knobs": {} },
           { "name": "Amp", "on": true, "knobs": {} }
@@ -94,7 +160,18 @@
       "title": "Another Brick in the Wall, Pt. 2",
       "artist": "Pink Floyd",
       "divisions": {
-        "Main": [
+        "Rhythm": [
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 8, "Tone": 10 } },
+          { "name": "Wah", "on": false, "knobs": {} },
+          { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Attack": 11, "Level": 11 } },
+          { "name": "DS-1", "on": false, "knobs": {} },
+          { "name": "Big Muff", "on": false, "knobs": {} },
+          { "name": "Flamma", "on": false, "knobs": {} },
+          { "name": "Levitate", "on": true, "mode": "Reverb", "knobs": { "Reverb": 9, "Decay": 8 } },
+          { "name": "Amp", "on": true, "mode": "Clean", "knobs": {} }
+        ],
+        "Solo": [
+          { "name": "Guitar", "on": true, "pickup": "Rhythm", "knobs": { "Volume": 10, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Attack": 11, "Level": 11 } },
           { "name": "DS-1", "on": true, "knobs": { "Dist": 7, "Tone": 11, "Level": 2 } },
@@ -110,7 +187,7 @@
       "artist": "Queens of the Stone Age",
       "divisions": {
         "Verse": [
-          { "name": "Guitar", "on": true, "knobs": { "Treble": 12, "Volume": 5.5 } },
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 8, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": false, "knobs": {} },
           { "name": "DS-1", "on": false, "knobs": {} },
@@ -120,7 +197,7 @@
           { "name": "Amp", "on": true, "knobs": {} }
         ],
         "Chorus": [
-          { "name": "Guitar", "on": true, "knobs": { "Treble": 12, "Volume": 5.5 } },
+          { "name": "Guitar", "on": true, "pickup": "Treble", "knobs": { "Volume": 10, "Tone": 10 } },
           { "name": "Wah", "on": false, "knobs": {} },
           { "name": "Compressor", "on": true, "knobs": { "Sustain": 10, "Level": 11, "Attack": 11 } },
           { "name": "DS-1", "on": false, "knobs": {} },

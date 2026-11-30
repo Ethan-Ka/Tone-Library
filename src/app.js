@@ -262,11 +262,16 @@ function makePedal(pedal) {
     state.textContent = state.textContent + " | " + pedal.mode;
   }
 
+  if (pedal.pickup) {
+    let pickup = document.createElement("p");
+    pickup.className = "pickup";
+    pickup.textContent = "Pickup: " + pedal.pickup;
+    box.append(pickup); 
+  }
   // create a row for the knobs
   let row = document.createElement("div");
   row.className = "knobs";
-  for (let [label, number] of Object.entries(pedal.knobs)) {
-    // draw knobs for each knob in the json
+  for (let [label, number] of Object.entries(pedal.knobs || {})) {
     row.append(makeKnob(label, number));
   }
   box.append(row);

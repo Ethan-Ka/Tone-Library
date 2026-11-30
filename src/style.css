@@ -1,5 +1,11 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
+
+@keyframes pedal-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
 body {
   margin: 8px;
   font-family: "Roboto", sans-serif;
@@ -16,6 +22,10 @@ nav {
 
 #song-list {
   list-style: none;
+}
+
+#song-list li {
+  margin-bottom: 0.5em;
 }
 
 #song-list a.selected {
@@ -35,6 +45,8 @@ nav {
   text-align: center;
   border: 1px solid black;
   padding: 8px;
+  animation: pedal-in 0.3s ease-out;
+  transition: all 0.3s ease;
 }
 
 .pedal h2 {
@@ -50,7 +62,10 @@ nav {
 
 .knobs {
   display: flex;
+  justify-content: center;
   gap: 1em;
+
+  transition: all 0.3s ease;
 }
 
 .knob {
@@ -72,6 +87,8 @@ nav {
   display: flex;
   gap: 0.5em;
   margin-bottom: 1em;
+
+  transition: all 0.3s ease;
 }
 
 #divisions button {
@@ -81,9 +98,25 @@ nav {
   background: white;
   cursor: pointer; /* override just in case, usually the browser
   will display a pointer, but in some cases on mine it did not. */
+
+  transition: all 0.3s ease;
 }
 
 #divisions button:selected {
   background: #000;
   color: #fff;
+}
+
+.pickup-switch text {
+  font-size: 11px;
+  text-anchor: middle;   
+  fill: currentColor;    
+}
+
+.pickup-switch text.active {
+  font-weight: bold;
+}
+
+.pickup-switch .tip {
+  fill: currentColor;    
 }
