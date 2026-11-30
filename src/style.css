@@ -106,17 +106,3 @@ nav {
   background: #000;
   color: #fff;
 }
-
-.pickup-switch text {
-  font-size: 11px;
-  text-anchor: middle;   
-  fill: currentColor;    
-}
-
-.pickup-switch text.active {
-  font-weight: bold;
-}
-
-.pickup-switch .tip {
-  fill: currentColor;    
-}
